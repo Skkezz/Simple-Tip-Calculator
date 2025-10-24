@@ -9,5 +9,16 @@ button.addEventListener("click", function (e) {
   const tip = tipInput.value;
   total = (1 + tip / 100) * amount;
 
-  totalElement.innerText = "$" + total;
+  const decimalNumArray = total.toString().split(".");
+  console.log(decimalNumArray);
+
+  if (amount === "" || tip === "") {
+    window.alert("Enter all inputs");
+  } else {
+    if (decimalNumArray.length > 1) {
+      totalElement.innerText = "$" + total.toFixed(2);
+    } else {
+      totalElement.innerText = "$" + total;
+    }
+  }
 });
