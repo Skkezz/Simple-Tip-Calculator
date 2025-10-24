@@ -1,0 +1,57 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(122, 122, 172);
+}
+
+form {
+  max-width: 100%;
+  height: auto;
+  padding: 2rem;
+  background-color: aqua;
+  border-radius: 4rem;
+  box-shadow: 0.2rem 0.2rem 0.2rem darkgrey;
+}
+
+form h1 {
+  text-align: center;
+  font-size: 2.25rem;
+  color: #6d8350;
+}
+
+form p {
+  font-size: 1.3rem;
+  text-decoration: overline;
+}
+
+fieldset p:last-of-type {
+  text-decoration: underline;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+}
+
+fieldset label {
+  font-size: 1.8rem;
+}
+
+fieldset input {
+  margin: 0.2rem 0;
+  border: none;
+  height: 1.3rem;
+}
+
+fieldset button {
+  margin-top: 0.4rem;
+  padding: 0.2rem;
+  font-size: 1.3rem;
+  border: none;
+  background-color: rgb(200, 161, 236);
+  border-radius: 2rem;
+  color: rgb(61, 3, 138);
+}
